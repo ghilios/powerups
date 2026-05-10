@@ -1,0 +1,67 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>false</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <LangVersion>12</LangVersion>
+
+    <RootNamespace>WhenPlugin</RootNamespace>
+    <AssemblyName>WhenPlugin</AssemblyName>
+    <Version>3.29.0.3</Version>
+    <AssemblyVersion>3.29.0.3</AssemblyVersion>
+    <FileVersion>3.29.0.3</FileVersion>
+
+    <!-- We supply our own AssemblyInfo.cs so we can preserve the exact
+         [AssemblyMetadata] manifest NINA reads when the plugin is loaded. -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+
+    <!-- Plugin DLLs ship into NINA's plugin folder; we don't need a
+         platform-specific output, the framework is loaded by the host. -->
+    <PlatformTarget>AnyCPU</PlatformTarget>
+
+    <!-- The decompiled tree contains some dead-store style patterns that the
+         compiler flags. Treat warnings as warnings, not errors. -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+
+    <!-- Plugin manifest pulls in resources via culture-neutral lookups. -->
+    <NeutralLanguage>en-US</NeutralLanguage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- NINA host assemblies, pinned to the exact stable version (3.2.0.9001)
+         the original plugin was built against. -->
+    <PackageReference Include="NINA.Plugin"       Version="3.2.0.9001" />
+    <PackageReference Include="NINA.Core"         Version="3.2.0.9001" />
+    <PackageReference Include="NINA.Profile"      Version="3.2.0.9001" />
+    <PackageReference Include="NINA.Sequencer"    Version="3.2.0.9001" />
+    <PackageReference Include="NINA.Equipment"    Version="3.2.0.9001" />
+    <PackageReference Include="NINA.Astrometry"   Version="3.2.0.9001" />
+    <PackageReference Include="NINA.WPF.Base"     Version="3.2.0.9001" />
+    <PackageReference Include="NINA.Image"        Version="3.2.0.9001" />
+    <PackageReference Include="NINA.PlateSolving" Version="3.2.0.9001" />
+
+    <!-- Third-party deps the plugin redistributes alongside the DLL.
+         Note: the NuGet id is "NCalcSync" (no dot), although the assembly is
+         still "NCalc.Sync". NCalc.Core flows in transitively. Same story for
+         BigDecimal — NCalc.Core 5.2.0 requires >= 2025.1001.2.129. -->
+    <PackageReference Include="NCalcSync"                   Version="5.2.0" />
+    <PackageReference Include="ExtendedNumerics.BigDecimal" Version="2025.1001.2.129" />
+
+    <!-- Transitive deps the plugin still consumes directly. -->
+    <PackageReference Include="Newtonsoft.Json"             Version="13.0.4" />
+    <PackageReference Include="Namotion.Reflection"         Version="3.4.2" />
+    <PackageReference Include="Serilog"                     Version="4.2.0" />
+    <PackageReference Include="Nito.AsyncEx.Coordination"   Version="5.1.2" />
+
+    <!-- NINA.Core requires >= 3.8.2-alpha; honor that transitive constraint. -->
+    <PackageReference Include="Accord.Math" Version="3.8.2-alpha" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Default WPF Page+Compile globs are perfect for the layout we built;
+         no explicit <Page>/<Compile> includes needed. -->
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,54 @@
+﻿<ResourceDictionary x:Class="WhenPlugin.When.Options" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:rules="clr-namespace:NINA.Core.Utility.ValidationRules;assembly=NINA.Core" xmlns:local="clr-namespace:WhenPlugin.When">
+    <DataTemplate x:Key="Sequencer Powerups_Options">
+        <StackPanel Orientation="Vertical">
+            <TextBlock Margin="0,0,0,10">
+                <TextBlock.Inlines>
+                    <Run FontWeight="Bold" FontSize="13pt" Text="Global Constants (applicable in any Constant expression). Note that these are optionally per profile!" />
+                </TextBlock.Inlines>
+            </TextBlock>
+            <StackPanel Orientation="Vertical">
+                <Border MinHeight="35" Margin="0,20,0,0" BorderThickness="1" BorderBrush="{StaticResource BorderBrush}">
+                    <Grid Background="{StaticResource BackgroundBrush}">
+                        <ItemsControl MinHeight="40" ItemsSource="{Binding Globals.Items}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" Visibility="Visible">
+                                        <Path Grid.Column="0" Width="20" Height="30" Margin="5,0,0,0" Stretch="Uniform" Fill="{StaticResource ButtonForegroundBrush}" Data="{Binding Icon}" />
+                                        <TextBlock VerticalAlignment="Center" Margin="12,0,0,0" Text="All Profiles" />
+                                        <CheckBox MinWidth="40" Margin="8,0,0,0" VerticalAlignment="Center" ToolTip="If set, this Global Constant will apply to ALL profiles; otherwise, just for the current profile." IsChecked="{Binding AllProfiles, Mode=TwoWay}" />
+                                        <TextBlock Margin="50,0,0,0" VerticalAlignment="Center" Text="Name:" />
+                                        <TextBox MinWidth="140" Margin="5,-1,10,-2" TextAlignment="Center" VerticalAlignment="Center" Text="{Binding Identifier, Mode=TwoWay}" />
+                                        <TextBlock VerticalAlignment="Center" Text="Value:" />
+                                        <TextBox VerticalAlignment="Center" MinWidth="40" Margin="5,-2,10,-2" ToolTip="" TextAlignment="Center" Text="{Binding Definition}" ToolTipOpening="ShowConstants" />
+                                        <local:SymControl Exp="{Binding Expr, Mode=TwoWay}" />
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </Grid>
+                </Border>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                <TextBlock VerticalAlignment="Center" Text="Roof status file: " />
+                <TextBox Margin="10,0,0,0" MinWidth="300" Grid.Column="1" VerticalAlignment="Center" VerticalContentAlignment="Center">
+                    <TextBox.Text>
+                        <Binding Path="RoofStatus" UpdateSourceTrigger="LostFocus">
+                            <Binding.ValidationRules>
+                                <rules:FileExistsOrEmptyRule />
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+                <Button Grid.Column="2" Width="20" Height="21" Margin="5,0,0,0" HorizontalAlignment="Center" VerticalAlignment="Center" Command="{Binding OpenRoofFilePathDiagCommand}">
+                    <Path Margin="2,10,2,0" Stretch="Uniform" UseLayoutRounding="True" Data="{StaticResource DotsSVG}" Fill="{StaticResource ButtonForegroundBrush}" />
+                </Button>
+                <TextBlock Margin="15,0,0,0" VerticalAlignment="Center" Text="Open string: " ToolTip="A string to match indicating the roof is open" />
+                <TextBox Margin="10,0,0,0" MinWidth="60" VerticalAlignment="Center" VerticalContentAlignment="Center" Text="{Binding RoofOpenString}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,15,0,0">
+                <TextBlock VerticalAlignment="Center" Text="Debug Logging: " />
+                <CheckBox MinWidth="40" Margin="5,0,0,0" VerticalAlignment="Center" IsChecked="{Binding LogMode, Mode=TwoWay}" />
+            </StackPanel>
+        </StackPanel>
+    </DataTemplate>
+</ResourceDictionary>

@@ -1,0 +1,1902 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WhenPlugin/3.29.0.3": {
+        "dependencies": {
+          "Accord.Math": "3.8.2-alpha",
+          "ExtendedNumerics.BigDecimal": "2025.1001.2.129",
+          "NCalcSync": "5.2.0",
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.Equipment": "3.2.0.9001",
+          "NINA.Image": "3.2.0.9001",
+          "NINA.PlateSolving": "3.2.0.9001",
+          "NINA.Plugin": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "NINA.Sequencer": "3.2.0.9001",
+          "NINA.WPF.Base": "3.2.0.9001",
+          "Namotion.Reflection": "3.4.2",
+          "Newtonsoft.Json": "13.0.4",
+          "Nito.AsyncEx.Coordination": "5.1.2",
+          "Serilog": "4.2.0",
+          "Microsoft.Web.WebView2.Core": "1.0.3296.44",
+          "Microsoft.Web.WebView2.WinForms": "1.0.3296.44",
+          "Microsoft.Web.WebView2.Wpf": "1.0.3296.44"
+        },
+        "runtime": {
+          "WhenPlugin.dll": {}
+        }
+      },
+      "Accord/3.8.2-alpha": {
+        "runtime": {
+          "lib/netstandard2.0/Accord.dll": {
+            "assemblyVersion": "3.8.2.0",
+            "fileVersion": "3.8.2.6153"
+          }
+        }
+      },
+      "Accord.Math/3.8.2-alpha": {
+        "dependencies": {
+          "Accord": "3.8.2-alpha"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Accord.Math.Core.dll": {
+            "assemblyVersion": "3.8.2.0",
+            "fileVersion": "3.8.2.6153"
+          },
+          "lib/netstandard2.0/Accord.Math.dll": {
+            "assemblyVersion": "3.8.2.0",
+            "fileVersion": "3.8.2.6153"
+          }
+        }
+      },
+      "Accord.Statistics/3.8.2-alpha": {
+        "dependencies": {
+          "Accord": "3.8.2-alpha",
+          "Accord.Math": "3.8.2-alpha"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Accord.Statistics.dll": {
+            "assemblyVersion": "3.8.2.0",
+            "fileVersion": "3.8.2.6153"
+          }
+        }
+      },
+      "ASCOM.Alpaca.Components/2.1.0": {
+        "dependencies": {
+          "ASCOM.Common.Components": "2.1.0",
+          "ASCOM.Exception.Library": "7.0.1",
+          "System.Text.Json": "9.0.5"
+        },
+        "runtime": {
+          "lib/netstandard2.0/ASCOM.Alpaca.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "ASCOM.Alpaca.Device/2.1.0": {
+        "dependencies": {
+          "ASCOM.Common.Components": "2.1.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/ASCOM.Alpaca.Device.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "ASCOM.Com.Components/2.1.0": {
+        "dependencies": {
+          "ASCOM.Common.Components": "2.1.0",
+          "ASCOM.Exception.Library": "7.0.1",
+          "ASCOM.Tools": "2.1.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/ASCOM.Com.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "ASCOM.Common.Components/2.1.0": {
+        "dependencies": {
+          "ASCOM.Exception.Library": "7.0.1",
+          "System.Text.Json": "9.0.5"
+        },
+        "runtime": {
+          "lib/netstandard2.0/ASCOM.Common.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "ASCOM.Exception.Library/7.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/ASCOM.Exceptions.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "7.0.9999.9999"
+          }
+        }
+      },
+      "ASCOM.Tools/2.1.0": {
+        "dependencies": {
+          "ASCOM.Common.Components": "2.1.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/ASCOM.Tools.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "AsyncEnumerator/4.0.2": {
+        "runtime": {
+          "lib/netstandard2.1/AsyncEnumerable.dll": {
+            "assemblyVersion": "4.0.2.0",
+            "fileVersion": "4.0.2.0"
+          }
+        }
+      },
+      "Castle.Core/5.2.1": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "8.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Castle.Core.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.2.1.0"
+          }
+        }
+      },
+      "Castle.Core.AsyncInterceptor/2.1.0": {
+        "dependencies": {
+          "Castle.Core": "5.2.1"
+        },
+        "runtime": {
+          "lib/net6.0/Castle.Core.AsyncInterceptor.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "CommunityToolkit.Mvvm/8.4.0": {
+        "runtime": {
+          "lib/net8.0/CommunityToolkit.Mvvm.dll": {
+            "assemblyVersion": "8.4.0.0",
+            "fileVersion": "8.4.0.1"
+          }
+        }
+      },
+      "CsvHelper/33.1.0": {
+        "runtime": {
+          "lib/net8.0/CsvHelper.dll": {
+            "assemblyVersion": "33.0.0.0",
+            "fileVersion": "33.1.0.26"
+          }
+        }
+      },
+      "DotNetProjects.Extended.Wpf.Toolkit/5.0.124": {
+        "runtime": {
+          "lib/net8.0-windows7.0/DotNetProjects.Wpf.Extended.Toolkit.dll": {
+            "assemblyVersion": "5.0.124.0",
+            "fileVersion": "5.0.124.0"
+          }
+        }
+      },
+      "EntityFramework/6.4.4": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.1",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/EntityFramework.SqlServer.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.400.420.21404"
+          },
+          "lib/netstandard2.1/EntityFramework.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.400.420.21404"
+          }
+        }
+      },
+      "ExtendedNumerics.BigDecimal/2025.1001.2.129": {
+        "runtime": {
+          "lib/net8.0/ExtendedNumerics.BigDecimal.dll": {
+            "assemblyVersion": "2025.1001.2.129",
+            "fileVersion": "2025.1001.2.129"
+          }
+        }
+      },
+      "Fastenshtein/1.0.10": {
+        "runtime": {
+          "lib/net8.0/Fastenshtein.dll": {
+            "assemblyVersion": "1.0.10.0",
+            "fileVersion": "1.0.10.0"
+          }
+        }
+      },
+      "Google.Protobuf/3.31.1": {
+        "runtime": {
+          "lib/net5.0/Google.Protobuf.dll": {
+            "assemblyVersion": "3.31.1.0",
+            "fileVersion": "3.31.1.0"
+          }
+        }
+      },
+      "Grpc.Core.Api/2.71.0": {
+        "runtime": {
+          "lib/netstandard2.1/Grpc.Core.Api.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.71.0.0"
+          }
+        }
+      },
+      "GrpcDotNetNamedPipes/3.1.0": {
+        "dependencies": {
+          "Google.Protobuf": "3.31.1",
+          "Grpc.Core.Api": "2.71.0"
+        },
+        "runtime": {
+          "lib/net8.0/GrpcDotNetNamedPipes.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "Iconic.Zlib.Netstandard/1.0.0": {
+        "runtime": {
+          "lib/netstandard1.3/Iconic.Zlib.Netstandard.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "K4os.Compression.LZ4/1.3.8": {
+        "runtime": {
+          "lib/net6.0/K4os.Compression.LZ4.dll": {
+            "assemblyVersion": "1.3.8.0",
+            "fileVersion": "1.3.8.0"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/8.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2/1.0.3296.44": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/WebView2Loader.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "1.0.3296.44"
+          },
+          "runtimes/win-x64/native/WebView2Loader.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.0.3296.44"
+          },
+          "runtimes/win-x86/native/WebView2Loader.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.0.3296.44"
+          }
+        }
+      },
+      "Microsoft.Xaml.Behaviors.Wpf/1.1.135": {
+        "runtime": {
+          "lib/net6.0-windows7.0/Microsoft.Xaml.Behaviors.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.135.29210"
+          }
+        }
+      },
+      "Namotion.Reflection/3.4.2": {
+        "runtime": {
+          "lib/net8.0/Namotion.Reflection.dll": {
+            "assemblyVersion": "3.4.2.0",
+            "fileVersion": "3.4.2.0"
+          }
+        }
+      },
+      "NCalc.Core/5.2.0": {
+        "dependencies": {
+          "ExtendedNumerics.BigDecimal": "2025.1001.2.129",
+          "Microsoft.Bcl.AsyncInterfaces": "8.0.0",
+          "Parlot": "1.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/NCalc.Core.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.0.20"
+          }
+        }
+      },
+      "NCalcSync/5.2.0": {
+        "dependencies": {
+          "NCalc.Core": "5.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/NCalc.Sync.dll": {
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.0.20"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.4": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.4.30916"
+          }
+        }
+      },
+      "NINA.Accord.Imaging/3.5.3": {
+        "dependencies": {
+          "Accord": "3.8.2-alpha",
+          "Accord.Math": "3.8.2-alpha",
+          "Accord.Statistics": "3.8.2-alpha",
+          "System.Drawing.Common": "8.0.10"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Accord.Imaging.dll": {
+            "assemblyVersion": "3.5.3.0",
+            "fileVersion": "3.8.3.6155"
+          }
+        }
+      },
+      "NINA.Astrometry/3.2.0.9001": {
+        "dependencies": {
+          "Fastenshtein": "1.0.10",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "Nito.AsyncEx.Context": "5.1.2",
+          "Nito.Disposables": "2.5.0",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Astrometry.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.Core/3.2.0.9001": {
+        "dependencies": {
+          "Accord.Math": "3.8.2-alpha",
+          "CommunityToolkit.Mvvm": "8.4.0",
+          "Google.Protobuf": "3.31.1",
+          "Grpc.Core.Api": "2.71.0",
+          "Newtonsoft.Json": "13.0.4",
+          "OxyPlot.Core": "2.2.0",
+          "Serilog.Sinks.Console": "6.0.0",
+          "Serilog.Sinks.File": "7.0.0",
+          "System.ComponentModel.Composition": "8.0.0",
+          "System.Data.SQLite": "1.0.119",
+          "System.Data.SqlClient": "4.9.0",
+          "System.IO.Ports": "8.0.0",
+          "System.Management": "8.0.0",
+          "System.Runtime.Caching": "8.0.1",
+          "ToastNotifications": "2.5.1"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Core.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        },
+        "resources": {
+          "lib/net8.0-windows7.0/ca-ES/NINA.Core.resources.dll": {
+            "locale": "ca-ES"
+          },
+          "lib/net8.0-windows7.0/cs-CZ/NINA.Core.resources.dll": {
+            "locale": "cs-CZ"
+          },
+          "lib/net8.0-windows7.0/da-DK/NINA.Core.resources.dll": {
+            "locale": "da-DK"
+          },
+          "lib/net8.0-windows7.0/de-DE/NINA.Core.resources.dll": {
+            "locale": "de-DE"
+          },
+          "lib/net8.0-windows7.0/el-GR/NINA.Core.resources.dll": {
+            "locale": "el-GR"
+          },
+          "lib/net8.0-windows7.0/en-GB/NINA.Core.resources.dll": {
+            "locale": "en-GB"
+          },
+          "lib/net8.0-windows7.0/en-US/NINA.Core.resources.dll": {
+            "locale": "en-US"
+          },
+          "lib/net8.0-windows7.0/es-ES/NINA.Core.resources.dll": {
+            "locale": "es-ES"
+          },
+          "lib/net8.0-windows7.0/eu-ES/NINA.Core.resources.dll": {
+            "locale": "eu-ES"
+          },
+          "lib/net8.0-windows7.0/fr-FR/NINA.Core.resources.dll": {
+            "locale": "fr-FR"
+          },
+          "lib/net8.0-windows7.0/gl-ES/NINA.Core.resources.dll": {
+            "locale": "gl-ES"
+          },
+          "lib/net8.0-windows7.0/hu-HU/NINA.Core.resources.dll": {
+            "locale": "hu-HU"
+          },
+          "lib/net8.0-windows7.0/it-IT/NINA.Core.resources.dll": {
+            "locale": "it-IT"
+          },
+          "lib/net8.0-windows7.0/ja-JP/NINA.Core.resources.dll": {
+            "locale": "ja-JP"
+          },
+          "lib/net8.0-windows7.0/ko-KR/NINA.Core.resources.dll": {
+            "locale": "ko-KR"
+          },
+          "lib/net8.0-windows7.0/nb-NO/NINA.Core.resources.dll": {
+            "locale": "nb-NO"
+          },
+          "lib/net8.0-windows7.0/nl-NL/NINA.Core.resources.dll": {
+            "locale": "nl-NL"
+          },
+          "lib/net8.0-windows7.0/pl-PL/NINA.Core.resources.dll": {
+            "locale": "pl-PL"
+          },
+          "lib/net8.0-windows7.0/pt-PT/NINA.Core.resources.dll": {
+            "locale": "pt-PT"
+          },
+          "lib/net8.0-windows7.0/ru-RU/NINA.Core.resources.dll": {
+            "locale": "ru-RU"
+          },
+          "lib/net8.0-windows7.0/tr-TR/NINA.Core.resources.dll": {
+            "locale": "tr-TR"
+          },
+          "lib/net8.0-windows7.0/uk-UA/NINA.Core.resources.dll": {
+            "locale": "uk-UA"
+          },
+          "lib/net8.0-windows7.0/zh-CN/NINA.Core.resources.dll": {
+            "locale": "zh-CN"
+          },
+          "lib/net8.0-windows7.0/zh-HK/NINA.Core.resources.dll": {
+            "locale": "zh-HK"
+          },
+          "lib/net8.0-windows7.0/zh-TW/NINA.Core.resources.dll": {
+            "locale": "zh-TW"
+          }
+        }
+      },
+      "NINA.CustomControlLibrary/3.2.0.9001": {
+        "dependencies": {
+          "NINA.Core": "3.2.0.9001",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.CustomControlLibrary.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.Equipment/3.2.0.9001": {
+        "dependencies": {
+          "ASCOM.Alpaca.Components": "2.1.0",
+          "ASCOM.Alpaca.Device": "2.1.0",
+          "ASCOM.Com.Components": "2.1.0",
+          "Castle.Core": "5.2.1",
+          "Castle.Core.AsyncInterceptor": "2.1.0",
+          "GrpcDotNetNamedPipes": "3.1.0",
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.Image": "3.2.0.9001",
+          "NINA.MGEN": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "NINA.nikoncswrapper": "3.2.0.9001",
+          "NJsonSchema": "11.3.2",
+          "SharpGIS.NmeaParser": "2.2.2",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Equipment.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.Image/3.2.0.9001": {
+        "dependencies": {
+          "Iconic.Zlib.Netstandard": "1.0.0",
+          "K4os.Compression.LZ4": "1.3.8",
+          "NINA.Accord.Imaging": "3.5.3",
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "Nito.AsyncEx": "5.1.2",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Image.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.MGEN/3.2.0.9001": {
+        "dependencies": {
+          "System.Drawing.Common": "8.0.10"
+        },
+        "runtime": {
+          "lib/netstandard2.0/NINA.MGEN.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.nikoncswrapper/3.2.0.9001": {
+        "runtime": {
+          "lib/netstandard2.0/nikoncswrapper.dll": {
+            "assemblyVersion": "1.8.0.0",
+            "fileVersion": "1.8.0.0"
+          }
+        }
+      },
+      "NINA.PlateSolving/3.2.0.9001": {
+        "dependencies": {
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.Equipment": "3.2.0.9001",
+          "NINA.Image": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.PlateSolving.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.Plugin/3.2.0.9001": {
+        "dependencies": {
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.Equipment": "3.2.0.9001",
+          "NINA.Image": "3.2.0.9001",
+          "NINA.PlateSolving": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "NINA.Sequencer": "3.2.0.9001",
+          "NINA.WPF.Base": "3.2.0.9001",
+          "NJsonSchema": "11.3.2",
+          "System.Data.SqlClient": "4.9.0",
+          "Trinet.Core.IO.Ntfs": "4.1.2"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Plugin.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.Profile/3.2.0.9001": {
+        "dependencies": {
+          "CommunityToolkit.Mvvm": "8.4.0",
+          "NINA.Core": "3.2.0.9001",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Profile.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.Sequencer/3.2.0.9001": {
+        "dependencies": {
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.CustomControlLibrary": "3.2.0.9001",
+          "NINA.Equipment": "3.2.0.9001",
+          "NINA.Image": "3.2.0.9001",
+          "NINA.PlateSolving": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "NINA.WPF.Base": "3.2.0.9001",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.Sequencer.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "NINA.WPF.Base/3.2.0.9001": {
+        "dependencies": {
+          "AsyncEnumerator": "4.0.2",
+          "CsvHelper": "33.1.0",
+          "DotNetProjects.Extended.Wpf.Toolkit": "5.0.124",
+          "Microsoft.Web.WebView2": "1.0.3296.44",
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.135",
+          "NINA.Accord.Imaging": "3.5.3",
+          "NINA.Astrometry": "3.2.0.9001",
+          "NINA.Core": "3.2.0.9001",
+          "NINA.CustomControlLibrary": "3.2.0.9001",
+          "NINA.Equipment": "3.2.0.9001",
+          "NINA.Image": "3.2.0.9001",
+          "NINA.MGEN": "3.2.0.9001",
+          "NINA.PlateSolving": "3.2.0.9001",
+          "NINA.Profile": "3.2.0.9001",
+          "Nito.Mvvm.Async": "1.0.0-pre-04",
+          "OxyPlot.Contrib": "2.1.2",
+          "OxyPlot.Contrib.Wpf": "2.1.2",
+          "OxyPlot.Wpf": "2.2.0",
+          "System.Data.SqlClient": "4.9.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/NINA.WPF.Base.dll": {
+            "assemblyVersion": "3.2.0.9001",
+            "fileVersion": "3.2.0.9001"
+          }
+        }
+      },
+      "Nito.AsyncEx/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Context": "5.1.2",
+          "Nito.AsyncEx.Coordination": "5.1.2",
+          "Nito.AsyncEx.Interop.WaitHandles": "5.1.2",
+          "Nito.AsyncEx.Oop": "5.1.2",
+          "Nito.AsyncEx.Tasks": "5.1.2",
+          "Nito.Cancellation": "1.1.2"
+        }
+      },
+      "Nito.AsyncEx.Context/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Tasks": "5.1.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Context.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0"
+          }
+        }
+      },
+      "Nito.AsyncEx.Coordination/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Tasks": "5.1.2",
+          "Nito.Collections.Deque": "1.1.1"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Coordination.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0"
+          }
+        }
+      },
+      "Nito.AsyncEx.Interop.WaitHandles/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Tasks": "5.1.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Interop.WaitHandles.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0"
+          }
+        }
+      },
+      "Nito.AsyncEx.Oop/5.1.2": {
+        "dependencies": {
+          "Nito.AsyncEx.Coordination": "5.1.2"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Oop.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0"
+          }
+        }
+      },
+      "Nito.AsyncEx.Tasks/5.1.2": {
+        "dependencies": {
+          "Nito.Disposables": "2.5.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.AsyncEx.Tasks.dll": {
+            "assemblyVersion": "5.1.2.0",
+            "fileVersion": "5.1.2.0"
+          }
+        }
+      },
+      "Nito.Cancellation/1.1.2": {
+        "dependencies": {
+          "Nito.Disposables": "2.5.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.Cancellation.dll": {
+            "assemblyVersion": "1.1.2.0",
+            "fileVersion": "1.1.2.0"
+          }
+        }
+      },
+      "Nito.Collections.Deque/1.1.1": {
+        "runtime": {
+          "lib/netstandard2.0/Nito.Collections.Deque.dll": {
+            "assemblyVersion": "1.1.1.0",
+            "fileVersion": "1.1.1.0"
+          }
+        }
+      },
+      "Nito.Disposables/2.5.0": {
+        "runtime": {
+          "lib/net8.0/Nito.Disposables.dll": {
+            "assemblyVersion": "2.5.0.0",
+            "fileVersion": "2.5.0.0"
+          }
+        }
+      },
+      "Nito.Mvvm.Async/1.0.0-pre-04": {
+        "dependencies": {
+          "Nito.Disposables": "2.5.0",
+          "Nito.Mvvm.Core": "1.3.1"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.Mvvm.Async.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Nito.Mvvm.Core/1.3.1": {
+        "dependencies": {
+          "Nito.Disposables": "2.5.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Nito.Mvvm.Core.dll": {
+            "assemblyVersion": "1.3.1.0",
+            "fileVersion": "1.3.1.0"
+          }
+        }
+      },
+      "NJsonSchema/11.3.2": {
+        "dependencies": {
+          "NJsonSchema.Annotations": "11.3.2",
+          "Namotion.Reflection": "3.4.2",
+          "Newtonsoft.Json": "13.0.4"
+        },
+        "runtime": {
+          "lib/net8.0/NJsonSchema.dll": {
+            "assemblyVersion": "11.3.2.0",
+            "fileVersion": "11.3.2.0"
+          }
+        }
+      },
+      "NJsonSchema.Annotations/11.3.2": {
+        "runtime": {
+          "lib/netstandard2.0/NJsonSchema.Annotations.dll": {
+            "assemblyVersion": "11.3.2.0",
+            "fileVersion": "11.3.2.0"
+          }
+        }
+      },
+      "OxyPlot.Contrib/2.1.2": {
+        "runtime": {
+          "lib/netstandard1.0/OxyPlot.Contrib.dll": {
+            "assemblyVersion": "2.1.2.0",
+            "fileVersion": "2.1.2.0"
+          }
+        }
+      },
+      "OxyPlot.Contrib.Wpf/2.1.2": {
+        "dependencies": {
+          "OxyPlot.Wpf": "2.2.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/OxyPlot.Contrib.Wpf.dll": {
+            "assemblyVersion": "2.1.2.0",
+            "fileVersion": "2.1.2.0"
+          }
+        }
+      },
+      "OxyPlot.Core/2.2.0": {
+        "runtime": {
+          "lib/net8.0/OxyPlot.dll": {
+            "assemblyVersion": "2.2.0.0",
+            "fileVersion": "2.2.0.0"
+          }
+        }
+      },
+      "OxyPlot.Wpf/2.2.0": {
+        "dependencies": {
+          "OxyPlot.Core": "2.2.0",
+          "OxyPlot.Wpf.Shared": "2.2.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/OxyPlot.Wpf.dll": {
+            "assemblyVersion": "2.2.0.0",
+            "fileVersion": "2.2.0.0"
+          }
+        }
+      },
+      "OxyPlot.Wpf.Shared/2.2.0": {
+        "dependencies": {
+          "OxyPlot.Core": "2.2.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows7.0/OxyPlot.Wpf.Shared.dll": {
+            "assemblyVersion": "2.2.0.0",
+            "fileVersion": "2.2.0.0"
+          }
+        }
+      },
+      "Parlot/1.0.2": {
+        "runtime": {
+          "lib/net8.0/Parlot.dll": {
+            "assemblyVersion": "1.0.2.0",
+            "fileVersion": "1.0.2.0"
+          }
+        }
+      },
+      "runtime.linux-arm.runtime.native.System.IO.Ports/8.0.0": {
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libSystem.IO.Ports.Native.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "runtime.linux-arm64.runtime.native.System.IO.Ports/8.0.0": {
+        "runtimeTargets": {
+          "runtimes/linux-arm64/native/libSystem.IO.Ports.Native.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "runtime.linux-x64.runtime.native.System.IO.Ports/8.0.0": {
+        "runtimeTargets": {
+          "runtimes/linux-x64/native/libSystem.IO.Ports.Native.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "runtime.native.System.Data.SqlClient.sni/4.4.0": {
+        "dependencies": {
+          "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
+          "runtime.win-x64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
+          "runtime.win-x86.runtime.native.System.Data.SqlClient.sni": "4.4.0"
+        }
+      },
+      "runtime.native.System.IO.Ports/8.0.0": {
+        "dependencies": {
+          "runtime.linux-arm.runtime.native.System.IO.Ports": "8.0.0",
+          "runtime.linux-arm64.runtime.native.System.IO.Ports": "8.0.0",
+          "runtime.linux-x64.runtime.native.System.IO.Ports": "8.0.0",
+          "runtime.osx-arm64.runtime.native.System.IO.Ports": "8.0.0",
+          "runtime.osx-x64.runtime.native.System.IO.Ports": "8.0.0"
+        }
+      },
+      "runtime.osx-arm64.runtime.native.System.IO.Ports/8.0.0": {
+        "runtimeTargets": {
+          "runtimes/osx-arm64/native/libSystem.IO.Ports.Native.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "runtime.osx-x64.runtime.native.System.IO.Ports/8.0.0": {
+        "runtimeTargets": {
+          "runtimes/osx-x64/native/libSystem.IO.Ports.Native.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/sni.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "4.6.25512.1"
+          }
+        }
+      },
+      "runtime.win-x64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+        "runtimeTargets": {
+          "runtimes/win-x64/native/sni.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "4.6.25512.1"
+          }
+        }
+      },
+      "runtime.win-x86.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+        "runtimeTargets": {
+          "runtimes/win-x86/native/sni.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "4.6.25512.1"
+          }
+        }
+      },
+      "Serilog/4.2.0": {
+        "runtime": {
+          "lib/net8.0/Serilog.dll": {
+            "assemblyVersion": "4.2.0.0",
+            "fileVersion": "4.2.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.Console/6.0.0": {
+        "dependencies": {
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.Console.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          }
+        }
+      },
+      "Serilog.Sinks.File/7.0.0": {
+        "dependencies": {
+          "Serilog": "4.2.0"
+        },
+        "runtime": {
+          "lib/net8.0/Serilog.Sinks.File.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.0.0"
+          }
+        }
+      },
+      "SharpGIS.NmeaParser/2.2.2": {
+        "dependencies": {
+          "System.IO.Ports": "8.0.0"
+        },
+        "runtime": {
+          "lib/netcoreapp2.1/NmeaParser.dll": {
+            "assemblyVersion": "2.2.2.0",
+            "fileVersion": "2.2.2.0"
+          }
+        }
+      },
+      "Stub.System.Data.SQLite.Core.NetStandard/1.0.119": {
+        "runtime": {
+          "lib/netstandard2.1/System.Data.SQLite.dll": {
+            "assemblyVersion": "1.0.119.0",
+            "fileVersion": "1.0.119.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/native/SQLite.Interop.dll": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/SQLite.Interop.dll": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/SQLite.Interop.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "1.0.119.0"
+          },
+          "runtimes/win-x86/native/SQLite.Interop.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "1.0.119.0"
+          }
+        }
+      },
+      "System.ComponentModel.Composition/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.ComponentModel.Composition.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Configuration.ConfigurationManager/8.0.1": {
+        "dependencies": {
+          "System.Diagnostics.EventLog": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Configuration.ConfigurationManager.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Data.SqlClient/4.9.0": {
+        "dependencies": {
+          "runtime.native.System.Data.SqlClient.sni": "4.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Data.SqlClient.dll": {
+            "assemblyVersion": "4.6.1.6",
+            "fileVersion": "4.900.24.56208"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/unix/lib/net8.0/System.Data.SqlClient.dll": {
+            "rid": "unix",
+            "assetType": "runtime",
+            "assemblyVersion": "4.6.1.6",
+            "fileVersion": "4.900.24.56208"
+          },
+          "runtimes/win/lib/net8.0/System.Data.SqlClient.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "4.6.1.6",
+            "fileVersion": "4.900.24.56208"
+          }
+        }
+      },
+      "System.Data.SQLite/1.0.119": {
+        "dependencies": {
+          "System.Data.SQLite.Core": "1.0.119",
+          "System.Data.SQLite.EF6": "1.0.119"
+        }
+      },
+      "System.Data.SQLite.Core/1.0.119": {
+        "dependencies": {
+          "Stub.System.Data.SQLite.Core.NetStandard": "1.0.119"
+        }
+      },
+      "System.Data.SQLite.EF6/1.0.119": {
+        "dependencies": {
+          "EntityFramework": "6.4.4"
+        },
+        "runtime": {
+          "lib/netstandard2.1/System.Data.SQLite.EF6.dll": {
+            "assemblyVersion": "1.0.119.0",
+            "fileVersion": "1.0.119.0"
+          }
+        }
+      },
+      "System.Diagnostics.EventLog/8.0.1": {
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Drawing.Common/8.0.10": {
+        "runtime": {
+          "lib/net8.0/System.Drawing.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46803"
+          }
+        }
+      },
+      "System.IO.Pipelines/9.0.5": {
+        "runtime": {
+          "lib/net8.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.525.21509"
+          }
+        }
+      },
+      "System.IO.Ports/8.0.0": {
+        "dependencies": {
+          "runtime.native.System.IO.Ports": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.IO.Ports.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/unix/lib/net8.0/System.IO.Ports.dll": {
+            "rid": "unix",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          },
+          "runtimes/win/lib/net8.0/System.IO.Ports.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Management/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Management.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Management.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
+      "System.Runtime.Caching/8.0.1": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "8.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/System.Runtime.Caching.dll": {
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.1024.46610"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net8.0/System.Runtime.Caching.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "System.Text.Encodings.Web/9.0.5": {
+        "runtime": {
+          "lib/net8.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.525.21509"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll": {
+            "rid": "browser",
+            "assetType": "runtime",
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.525.21509"
+          }
+        }
+      },
+      "System.Text.Json/9.0.5": {
+        "dependencies": {
+          "System.IO.Pipelines": "9.0.5",
+          "System.Text.Encodings.Web": "9.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/System.Text.Json.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.525.21509"
+          }
+        }
+      },
+      "ToastNotifications/2.5.1": {
+        "runtime": {
+          "lib/net40/ToastNotifications.dll": {
+            "assemblyVersion": "2.5.1.0",
+            "fileVersion": "2.5.1.0"
+          }
+        }
+      },
+      "Trinet.Core.IO.Ntfs/4.1.2": {
+        "runtime": {
+          "lib/netstandard2.0/Trinet.Core.IO.Ntfs.dll": {
+            "assemblyVersion": "4.1.2.0",
+            "fileVersion": "4.1.2.0"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.Core/1.0.3296.44": {
+        "runtime": {
+          "Microsoft.Web.WebView2.Core.dll": {
+            "assemblyVersion": "1.0.3296.44",
+            "fileVersion": "1.0.3296.44"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.WinForms/1.0.3296.44": {
+        "runtime": {
+          "Microsoft.Web.WebView2.WinForms.dll": {
+            "assemblyVersion": "1.0.3296.44",
+            "fileVersion": "1.0.3296.44"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.Wpf/1.0.3296.44": {
+        "runtime": {
+          "Microsoft.Web.WebView2.Wpf.dll": {
+            "assemblyVersion": "1.0.3296.44",
+            "fileVersion": "1.0.3296.44"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WhenPlugin/3.29.0.3": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Accord/3.8.2-alpha": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g/EKYGdeMKTMJt7XtB65f+RyVW5ALfU1f1T1dpIGXOqzBtaaNK+OGB6pFY9RFrjKPQNUlnKUWF2jwH5knM+X7A==",
+      "path": "accord/3.8.2-alpha",
+      "hashPath": "accord.3.8.2-alpha.nupkg.sha512"
+    },
+    "Accord.Math/3.8.2-alpha": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-derpraljs7QO7U06DzGu1EHNVN+LGM2oA/z3M/zERSWXGs/BVOjMtUBx5WjdMnKXaM0OJiqZFNus3y3C04/H2w==",
+      "path": "accord.math/3.8.2-alpha",
+      "hashPath": "accord.math.3.8.2-alpha.nupkg.sha512"
+    },
+    "Accord.Statistics/3.8.2-alpha": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-smQUcRwCGM6apaQrnjpc2Fo07k32bZ6W0r4oaUgftpsHMq8uFLUdMOljuyWddTrgjXFD8Lxkvkngb4nd+LpUwg==",
+      "path": "accord.statistics/3.8.2-alpha",
+      "hashPath": "accord.statistics.3.8.2-alpha.nupkg.sha512"
+    },
+    "ASCOM.Alpaca.Components/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8SbH1lfP9vOTQmUDJqemXC0MoHypksQlbvhFV8Z9YVEeMzDpey+a8sUfbQMO+HwgiiYln9mf2HCzBVKr1Lt8DQ==",
+      "path": "ascom.alpaca.components/2.1.0",
+      "hashPath": "ascom.alpaca.components.2.1.0.nupkg.sha512"
+    },
+    "ASCOM.Alpaca.Device/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9cUefA9k1Tm3StJONQCYFXwbNUCXDUQsJ7Zq8wA+X8Nh+aP67vb42u+9zDrH3boRiQPl3khOiFmDYg12EPFPGg==",
+      "path": "ascom.alpaca.device/2.1.0",
+      "hashPath": "ascom.alpaca.device.2.1.0.nupkg.sha512"
+    },
+    "ASCOM.Com.Components/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SPRbuH9JDQIqUAt4oHVI17TVHR7plbaOv58g0OvHvVVRpVKuZDTgRajmt/iXMZlfsxk9n6MFJfDK6Mo3ctxH0A==",
+      "path": "ascom.com.components/2.1.0",
+      "hashPath": "ascom.com.components.2.1.0.nupkg.sha512"
+    },
+    "ASCOM.Common.Components/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ub21HPlEDJnMKHHxGlbNJ5KTScxIELRM2RYZ8Ua7N8ztydpnECwWOD732uHXsa5WDZiVbGg/8U1nZ+TS0Z0wxQ==",
+      "path": "ascom.common.components/2.1.0",
+      "hashPath": "ascom.common.components.2.1.0.nupkg.sha512"
+    },
+    "ASCOM.Exception.Library/7.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-76EMjk9gELjBQf+diTDs75UQRI0e0qf90+eOZVxxFRyvZ0mKt7EpDhTQ6X+J5ZiC1zgItXOtU6FM3UXa1nHNLg==",
+      "path": "ascom.exception.library/7.0.1",
+      "hashPath": "ascom.exception.library.7.0.1.nupkg.sha512"
+    },
+    "ASCOM.Tools/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Df4uyFl+E8JfgeTeBcHPHXL/vnNXuxhspA052+ltJZNBTQ+xjl9cNi07pbwNNVIk7N+Nkk9Zq0B+xbHiYRrxdQ==",
+      "path": "ascom.tools/2.1.0",
+      "hashPath": "ascom.tools.2.1.0.nupkg.sha512"
+    },
+    "AsyncEnumerator/4.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mjBg9pGuQVbCeC/3t75B74mRjIIqOg6o212CJ7g37wRrPIJTGzuFKo9/TsVuJl2by2I1ESJLyFnNFHHEMRUysA==",
+      "path": "asyncenumerator/4.0.2",
+      "hashPath": "asyncenumerator.4.0.2.nupkg.sha512"
+    },
+    "Castle.Core/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wHARzQA695jwwKreOzNsq54KiGqKP38tv8hi8e2FXDEC/sA6BtrX90tVPDkOfVu13PbEzr00TCV8coikl+D1Iw==",
+      "path": "castle.core/5.2.1",
+      "hashPath": "castle.core.5.2.1.nupkg.sha512"
+    },
+    "Castle.Core.AsyncInterceptor/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1vOovJnbjjoCFbPPNLvLTeiqJwoA+aRXkhXcgCQY0pi1eejGqCegJwl58pIIPH/uKDfUXnPIo7aqSrcXEyEH1Q==",
+      "path": "castle.core.asyncinterceptor/2.1.0",
+      "hashPath": "castle.core.asyncinterceptor.2.1.0.nupkg.sha512"
+    },
+    "CommunityToolkit.Mvvm/8.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tqVU8yc/ADO9oiTRyTnwhFN68hCwvkliMierptWOudIAvWY1mWCh5VFh+guwHJmpMwfg0J0rY+yyd5Oy7ty9Uw==",
+      "path": "communitytoolkit.mvvm/8.4.0",
+      "hashPath": "communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+    },
+    "CsvHelper/33.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kqfTOZGrn7NarNeXgjh86JcpTHUoeQDMB8t9NVa/ZtlSYiV1rxfRnQ49WaJsob4AiGrbK0XDzpyKkBwai4F8eg==",
+      "path": "csvhelper/33.1.0",
+      "hashPath": "csvhelper.33.1.0.nupkg.sha512"
+    },
+    "DotNetProjects.Extended.Wpf.Toolkit/5.0.124": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-338uipcdd07QCRakPxwQfkmaxAkhwQvrl9VUQ44F3o7XgXEF8wTSH6vWD+qRGTDhfyWosCk7+3wrIglAF4H1lQ==",
+      "path": "dotnetprojects.extended.wpf.toolkit/5.0.124",
+      "hashPath": "dotnetprojects.extended.wpf.toolkit.5.0.124.nupkg.sha512"
+    },
+    "EntityFramework/6.4.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yj1+/4tci7Panu3jKDHYizxwVm0Jvm7b7m057b5h4u8NUHGCR8WIWirBTw+8EptRffwftIWPBeIRGNKD1ewEMQ==",
+      "path": "entityframework/6.4.4",
+      "hashPath": "entityframework.6.4.4.nupkg.sha512"
+    },
+    "ExtendedNumerics.BigDecimal/2025.1001.2.129": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+woGT1lsBtwkntOpx2EZbdbySv0aWPefE0vrfvclxVdbi4oa2bbtphFPWgMiQe+kRCPICbfFJwp6w1DuR7Ge2Q==",
+      "path": "extendednumerics.bigdecimal/2025.1001.2.129",
+      "hashPath": "extendednumerics.bigdecimal.2025.1001.2.129.nupkg.sha512"
+    },
+    "Fastenshtein/1.0.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fZ5DKypgdTkwfchV4fZ5OFFGYu49B8YbUMr6hN6Azl7IziIsyKARqdU3EZt/oQJyV71eQxpY9jL2J1tXb2gvlQ==",
+      "path": "fastenshtein/1.0.10",
+      "hashPath": "fastenshtein.1.0.10.nupkg.sha512"
+    },
+    "Google.Protobuf/3.31.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gSnJbUmGiOTdWddPhqzrEscHq9Ls6sqRDPB9WptckyjTUyx70JOOAaDLkFff8gManZNN3hllQ4aQInnQyq/Z/A==",
+      "path": "google.protobuf/3.31.1",
+      "hashPath": "google.protobuf.3.31.1.nupkg.sha512"
+    },
+    "Grpc.Core.Api/2.71.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QquqUC37yxsDzd1QaDRsH2+uuznWPTS8CVE2Yzwl3CvU4geTNkolQXoVN812M2IwT6zpv3jsZRc9ExJFNFslTg==",
+      "path": "grpc.core.api/2.71.0",
+      "hashPath": "grpc.core.api.2.71.0.nupkg.sha512"
+    },
+    "GrpcDotNetNamedPipes/3.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IEbpody7yYtL+oTNGRJspbK+Xne2fWzhiAOmJxJ8zoS3knFv0jDxv0WgJxO2cOCpoItn1cv4X4dloxSbFPB3eA==",
+      "path": "grpcdotnetnamedpipes/3.1.0",
+      "hashPath": "grpcdotnetnamedpipes.3.1.0.nupkg.sha512"
+    },
+    "Iconic.Zlib.Netstandard/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1CqyBU2WER/qDzatH4zRv25/YrUYn5dyJ0zMkk7J78yjQ9VSfwkLoF1VGn6kyXAtMVe2wxQp4AFjj7gbGeIDhg==",
+      "path": "iconic.zlib.netstandard/1.0.0",
+      "hashPath": "iconic.zlib.netstandard.1.0.0.nupkg.sha512"
+    },
+    "K4os.Compression.LZ4/1.3.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LhwlPa7c1zs1OV2XadMtAWdImjLIsqFJPoRcIWAadSRn0Ri1DepK65UbWLPmt4riLqx2d40xjXRk0ogpqNtK7g==",
+      "path": "k4os.compression.lz4/1.3.8",
+      "hashPath": "k4os.compression.lz4.1.3.8.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3WA9q9yVqJp222P3x1wYIGDAkpjAku0TMUaaQV22g6L67AI0LdOIrVS7Ht2vJfLHGSPVuqN94vIr15qn+HEkHw==",
+      "path": "microsoft.bcl.asyncinterfaces/8.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512"
+    },
+    "Microsoft.Web.WebView2/1.0.3296.44": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dDCbfdpka+X9TDpTqlJY1Ydz+BQ/KOYNtnJvXXqtBONe96rkwk9wZSLasw7yCo4NI1rXuDg2qAfDtV9K1vl8eg==",
+      "path": "microsoft.web.webview2/1.0.3296.44",
+      "hashPath": "microsoft.web.webview2.1.0.3296.44.nupkg.sha512"
+    },
+    "Microsoft.Xaml.Behaviors.Wpf/1.1.135": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-r8qBEXmQfORso2+MVHnt8PSH4761zJ0SIxgQTSEDVLU97EN2FZdG6/ZCYUPhQy+OrPKgnpYBCAs3PS6Bs7wRsg==",
+      "path": "microsoft.xaml.behaviors.wpf/1.1.135",
+      "hashPath": "microsoft.xaml.behaviors.wpf.1.1.135.nupkg.sha512"
+    },
+    "Namotion.Reflection/3.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZHrvPdAg7zV78iOTiH9ua+34rBfn4iH6Bjfo2bzUHOGD3KkjGUvqxBFy+v9p6qwV+GEeYWl4NOqXH8tVcZOMpw==",
+      "path": "namotion.reflection/3.4.2",
+      "hashPath": "namotion.reflection.3.4.2.nupkg.sha512"
+    },
+    "NCalc.Core/5.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gMkEX+FAYUPMRsPzwRCk9qEOJ79H5JDpc7jo2jsff6QDidjk2U/X1XWaoLLMGsoqggY+03QEwU2jo4cF9vLfwg==",
+      "path": "ncalc.core/5.2.0",
+      "hashPath": "ncalc.core.5.2.0.nupkg.sha512"
+    },
+    "NCalcSync/5.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SrGdIS0PZkCB1w8NqF9ajPxK+EXBby/tNxQ4p0mlb6S1abdAZzWiTCMtdcxnuGvBUt+MDRl2Pk7dH0K9o+PPbA==",
+      "path": "ncalcsync/5.2.0",
+      "hashPath": "ncalcsync.5.2.0.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
+      "path": "newtonsoft.json/13.0.4",
+      "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
+    },
+    "NINA.Accord.Imaging/3.5.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RYhsfaaEkXtleyeBey0swidpX46MYeSmGlvRdPwIP6NizucSgd/LPW6rzZJEMLJbRhlV3kuyQAAvXhEm6Gw2MQ==",
+      "path": "nina.accord.imaging/3.5.3",
+      "hashPath": "nina.accord.imaging.3.5.3.nupkg.sha512"
+    },
+    "NINA.Astrometry/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X/XbrkAE6T3dGvRe8ASQP/ZAK74/x+d73/fhm0ywM5w33BPf7K46WsksKKWDyGJjxG6lfkQm7iI7jmc7Q03dFQ==",
+      "path": "nina.astrometry/3.2.0.9001",
+      "hashPath": "nina.astrometry.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.Core/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g9CkZrYeS/n3UCzVsD2nQPBZmSSMBL/grqkUWYJJhIZpn6pPRpc7Dxy3BrX0GypuvMo6UG8xRgAWlfZQkUU0AA==",
+      "path": "nina.core/3.2.0.9001",
+      "hashPath": "nina.core.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.CustomControlLibrary/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9gD/bSvE3jag1XLEj3DcePxyUYydf2PgEmBuAbx3c3Vs6qNn6/9O1PgNOfs86pAwrnCaYwFX0JkdgqHGc2RyiQ==",
+      "path": "nina.customcontrollibrary/3.2.0.9001",
+      "hashPath": "nina.customcontrollibrary.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.Equipment/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Bukz5YnkZCxMGmXwC4MRrrksV8SNb92Tjx6G3USDkfcsrihfybkpqHtcEyTAakG8ZNUuMuwINPNQ5ybZEEFB6Q==",
+      "path": "nina.equipment/3.2.0.9001",
+      "hashPath": "nina.equipment.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.Image/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vMd93LWv7WgwaNPFQqRdzk15IzyqhF/ptO7jf+yXCJLJ/mP7OM0dk0Yuvqr3gZd7NmsXAxhm8SrQtZCMjxCDPw==",
+      "path": "nina.image/3.2.0.9001",
+      "hashPath": "nina.image.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.MGEN/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uBU7U75e/FeoVNZg9klZQUUSfLLJW0Ghqu9QkYVZHYpDfMdsDEeNwGo5i0PlztFvMtxMyLSPqpQRr9Yy9xVklw==",
+      "path": "nina.mgen/3.2.0.9001",
+      "hashPath": "nina.mgen.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.nikoncswrapper/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ucfyexpYlo7pAacdtAgh7Gv8PfX40sFsqgDlXSRTenWSgqlvdhqMtWq+XPATp3utFeafT4AbNjU2jaaW6dEbYg==",
+      "path": "nina.nikoncswrapper/3.2.0.9001",
+      "hashPath": "nina.nikoncswrapper.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.PlateSolving/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5xRCLrEYVJb4Sju7DDdaFvVZ6Nls1LHABB6xjXnwQWeE/Xpc8FzrvxOySPbGFefuGUR8+17pwmixsCjapzm2Xg==",
+      "path": "nina.platesolving/3.2.0.9001",
+      "hashPath": "nina.platesolving.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.Plugin/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6lCEJ7GcORcBHkYRjrbMWKQqW9MvD4Qh3bmo/PlwNrOpm/6ARvb+nYdeNDRJ7qJdHc/60CD7VS0w8Y6JhQOLNw==",
+      "path": "nina.plugin/3.2.0.9001",
+      "hashPath": "nina.plugin.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.Profile/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X2aDl2f0iBQwRjgy02oTSl3JFlTJ4G/Gx1EF1H78BAch3wm3cr9iMV8g34ZtHws6ecxtbK/TIor8Pc3CsL+GuA==",
+      "path": "nina.profile/3.2.0.9001",
+      "hashPath": "nina.profile.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.Sequencer/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yf+F0fg6cdu7DIALhCUHvN9F7PO9ifjeOlutbeEeRo+TVNrIqOk+HrWUvAhTG7XHhN1e7+hbhSdIu1grPTq6Fw==",
+      "path": "nina.sequencer/3.2.0.9001",
+      "hashPath": "nina.sequencer.3.2.0.9001.nupkg.sha512"
+    },
+    "NINA.WPF.Base/3.2.0.9001": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dFixpbB/fPm+m4CPgFL9vd166VT6csOHgj/A3oylavNongb0tQUkOYfpWIJYE678LFwZjF0RR04LorwHyCDoRg==",
+      "path": "nina.wpf.base/3.2.0.9001",
+      "hashPath": "nina.wpf.base.3.2.0.9001.nupkg.sha512"
+    },
+    "Nito.AsyncEx/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hq+N63M/2znx2z1VzvPDHNg+HIWKdIloEZre+P7E0O+2iRf1Q4HBOgeiJU6SzFD/fWoyKyKSSSrekk4RgiXaeQ==",
+      "path": "nito.asyncex/5.1.2",
+      "hashPath": "nito.asyncex.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Context/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rMwL7Nj3oNyvFu/jxUzQ/YBobEkM2RQHe+5mpCDRyq6mfD7vCj7Z3rjB6XgpM6Mqcx1CA2xGv0ascU/2Xk8IIg==",
+      "path": "nito.asyncex.context/5.1.2",
+      "hashPath": "nito.asyncex.context.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Coordination/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QMyUfsaxov//0ZMbOHWr9hJaBFteZd66DV1ay4J5wRODDb8+K/uHC7+3VsOflo6SVw/29mu8OWZp8vMDSuzc0w==",
+      "path": "nito.asyncex.coordination/5.1.2",
+      "hashPath": "nito.asyncex.coordination.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Interop.WaitHandles/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qym29lFBCSIacKvFcJDW+beXzuO+6y9lWdd1KecxzzAqtNuvlYgNPwIsxwdhEINLhTT4aDuCM3JalpUZYWI51Q==",
+      "path": "nito.asyncex.interop.waithandles/5.1.2",
+      "hashPath": "nito.asyncex.interop.waithandles.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Oop/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MxQl/NFoPgMApyjbB2fSZBrjdf9r6ODd/BTrWLyJKYX6UeNfw0Ocr0cPiTg2LRN0Ayud8Gj4dh67AdasNn709Q==",
+      "path": "nito.asyncex.oop/5.1.2",
+      "hashPath": "nito.asyncex.oop.5.1.2.nupkg.sha512"
+    },
+    "Nito.AsyncEx.Tasks/5.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jEkCfR2/M26OK/U4G7SEN063EU/F4LiVA06TtpZILMdX/quIHCg+wn31Zerl2LC+u1cyFancjTY3cNAr2/89PA==",
+      "path": "nito.asyncex.tasks/5.1.2",
+      "hashPath": "nito.asyncex.tasks.5.1.2.nupkg.sha512"
+    },
+    "Nito.Cancellation/1.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Z+SZKp0KxMC6tEVbXe8ah4pBJadyqP0pObQMaZcBavhIDEIsGuxt7PL+B9AiNJD3Ni5VgnZsnii5HPJgVDE81w==",
+      "path": "nito.cancellation/1.1.2",
+      "hashPath": "nito.cancellation.1.1.2.nupkg.sha512"
+    },
+    "Nito.Collections.Deque/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CU0/Iuv5VDynK8I8pDLwkgF0rZhbQoZahtodfL0M3x2gFkpBRApKs8RyMyNlAi1mwExE4gsmqQXk4aFVvW9a4Q==",
+      "path": "nito.collections.deque/1.1.1",
+      "hashPath": "nito.collections.deque.1.1.1.nupkg.sha512"
+    },
+    "Nito.Disposables/2.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-l0OuzZ2T/botMbOvPGY6yp3v+69aMrt+wzST/tFdGnHEFVXbbdOFxu3bfo9XH1N1H0LCQlA3RmFvlPO8zA+faw==",
+      "path": "nito.disposables/2.5.0",
+      "hashPath": "nito.disposables.2.5.0.nupkg.sha512"
+    },
+    "Nito.Mvvm.Async/1.0.0-pre-04": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vKZpTrohZUvflxR75hyVIMZsJfBBUHPww+23q0SIm8pH9j+RP5EUZs+WUxXRKLMQHXuucwbB25u1JXrwXh93PA==",
+      "path": "nito.mvvm.async/1.0.0-pre-04",
+      "hashPath": "nito.mvvm.async.1.0.0-pre-04.nupkg.sha512"
+    },
+    "Nito.Mvvm.Core/1.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KM31z8OqnDNJI7iKxgYfTXxJFw0rdrg7EatU5G/PjcJt4LiD+75NX83pE5DnRXb8gtB0SYWJvDN+brbpUNBHNg==",
+      "path": "nito.mvvm.core/1.3.1",
+      "hashPath": "nito.mvvm.core.1.3.1.nupkg.sha512"
+    },
+    "NJsonSchema/11.3.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QXvelMLKz1NsMPc0HndaaxryNIV1V+AFYuZV9w3H6e+03jp3f3n1w8XLcIaA5WA51EHQdZEP4V2Bfgl6kpxDKg==",
+      "path": "njsonschema/11.3.2",
+      "hashPath": "njsonschema.11.3.2.nupkg.sha512"
+    },
+    "NJsonSchema.Annotations/11.3.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rSwQFKdLlq/lbAJfYqI5KBE46KJCbc99L6G9XM1nVpCOxE0eoaNE8+fkJ7Ws+I5VqP7oEPGKXTR3Q7PmYoeTDA==",
+      "path": "njsonschema.annotations/11.3.2",
+      "hashPath": "njsonschema.annotations.11.3.2.nupkg.sha512"
+    },
+    "OxyPlot.Contrib/2.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yfwGmuZpwurgzz7Y3GBbHwkbYMuSVEWqwFbHwcvey6rbWlyKHnDKtTocrgEgqjSgiozzERIazgnb/iKyF/k4+Q==",
+      "path": "oxyplot.contrib/2.1.2",
+      "hashPath": "oxyplot.contrib.2.1.2.nupkg.sha512"
+    },
+    "OxyPlot.Contrib.Wpf/2.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-m1eK9bxZpSMQWGjLhgJVdiDiVqVS+S5B895Pon9PWb4RnMSjgbakTJ2cpAcIG3jTmcC8HfCaXj52Ys0VP05jzA==",
+      "path": "oxyplot.contrib.wpf/2.1.2",
+      "hashPath": "oxyplot.contrib.wpf.2.1.2.nupkg.sha512"
+    },
+    "OxyPlot.Core/2.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QhXNdXR5FPpro/VoLx3BOp6AhQo7YrbfmWEZ9cgY+pnYM7RYORZjnu+aDMA8ka9A1r8hLkX//NbCPZNUv+l8qA==",
+      "path": "oxyplot.core/2.2.0",
+      "hashPath": "oxyplot.core.2.2.0.nupkg.sha512"
+    },
+    "OxyPlot.Wpf/2.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-69KzgsMWpJSZmeXZt07FwfV7B1D4CM1nl0MWMj4wjrCsb3USBMo32up1+fQIjxp5tHCPdGwX9VWhSxW8nsY7pQ==",
+      "path": "oxyplot.wpf/2.2.0",
+      "hashPath": "oxyplot.wpf.2.2.0.nupkg.sha512"
+    },
+    "OxyPlot.Wpf.Shared/2.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JoOD/feTOlKFmgXqeTNrl4Ze0i0L6WizPapNw9pXwot+cnI0qhFgYv3tFjlSdu51hZw0EgmcgeRXMtm5bkueYA==",
+      "path": "oxyplot.wpf.shared/2.2.0",
+      "hashPath": "oxyplot.wpf.shared.2.2.0.nupkg.sha512"
+    },
+    "Parlot/1.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MVF15eZfdTxA0yH43E4xDgByRPlyrLkXKq5/0FtQQvNwOJIljz2p4/phEdLnjWhhftu9isae1EGVydnY333AFw==",
+      "path": "parlot/1.0.2",
+      "hashPath": "parlot.1.0.2.nupkg.sha512"
+    },
+    "runtime.linux-arm.runtime.native.System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gK720fg6HemDg8sXcfy+xCMZ9+hF78Gc7BmREbmkS4noqlu1BAr9qZtuWGhLzFjBfgecmdtl4+SYVwJ1VneZBQ==",
+      "path": "runtime.linux-arm.runtime.native.system.io.ports/8.0.0",
+      "hashPath": "runtime.linux-arm.runtime.native.system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "runtime.linux-arm64.runtime.native.System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KYG6/3ojhEWbb3FwQAKgGWPHrY+HKUXXdVjJlrtyCLn3EMcNTaNcPadb2c0ndQzixZSmAxZKopXJr0nLwhOrpQ==",
+      "path": "runtime.linux-arm64.runtime.native.system.io.ports/8.0.0",
+      "hashPath": "runtime.linux-arm64.runtime.native.system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "runtime.linux-x64.runtime.native.System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Wnw5vhA4mgGbIFoo6l9Fk3iEcwRSq49a1aKwJgXUCUtEQLCSUDjTGSxqy/oMUuOyyn7uLHsH8KgZzQ1y3lReiQ==",
+      "path": "runtime.linux-x64.runtime.native.system.io.ports/8.0.0",
+      "hashPath": "runtime.linux-x64.runtime.native.system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "runtime.native.System.Data.SqlClient.sni/4.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-A8v6PGmk+UGbfWo5Ixup0lPM4swuSwOiayJExZwKIOjTlFFQIsu3QnDXECosBEyrWSPryxBVrdqtJyhK3BaupQ==",
+      "path": "runtime.native.system.data.sqlclient.sni/4.4.0",
+      "hashPath": "runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
+    },
+    "runtime.native.System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ee7Sz5llLpTgyKIWzKI/GeuRSbFkOABgJRY00SqTY0OkTYtkB+9l5rFZfE7fxPA3c22RfytCBYkUdAkcmwMjQg==",
+      "path": "runtime.native.system.io.ports/8.0.0",
+      "hashPath": "runtime.native.system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "runtime.osx-arm64.runtime.native.System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rbUBLAaFW9oVkbsb0+XSrAo2QdhBeAyzLl5KQ6Oci9L/u626uXGKInsVJG6B9Z5EO8bmplC8tsMiaHK8wOBZ+w==",
+      "path": "runtime.osx-arm64.runtime.native.system.io.ports/8.0.0",
+      "hashPath": "runtime.osx-arm64.runtime.native.system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "runtime.osx-x64.runtime.native.System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IcfB4jKtM9pkzP9OpYelEcUX1MiDt0IJPBh3XYYdEISFF+6Mc+T8WWi0dr9wVh1gtcdVjubVEIBgB8BHESlGfQ==",
+      "path": "runtime.osx-x64.runtime.native.system.io.ports/8.0.0",
+      "hashPath": "runtime.osx-x64.runtime.native.system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LbrynESTp3bm5O/+jGL8v0Qg5SJlTV08lpIpFesXjF6uGNMWqFnUQbYBJwZTeua6E/Y7FIM1C54Ey1btLWupdg==",
+      "path": "runtime.win-arm64.runtime.native.system.data.sqlclient.sni/4.4.0",
+      "hashPath": "runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
+    },
+    "runtime.win-x64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-38ugOfkYJqJoX9g6EYRlZB5U2ZJH51UP8ptxZgdpS07FgOEToV+lS11ouNK2PM12Pr6X/PpT5jK82G3DwH/SxQ==",
+      "path": "runtime.win-x64.runtime.native.system.data.sqlclient.sni/4.4.0",
+      "hashPath": "runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
+    },
+    "runtime.win-x86.runtime.native.System.Data.SqlClient.sni/4.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YhEdSQUsTx+C8m8Bw7ar5/VesXvCFMItyZF7G1AUY+OM0VPZUOeAVpJ4Wl6fydBGUYZxojTDR3I6Bj/+BPkJNA==",
+      "path": "runtime.win-x86.runtime.native.system.data.sqlclient.sni/4.4.0",
+      "hashPath": "runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
+    },
+    "Serilog/4.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gmoWVOvKgbME8TYR+gwMf7osROiWAURterc6Rt2dQyX7wtjZYpqFiA/pY6ztjGQKKV62GGCyOcmtP1UKMHgSmA==",
+      "path": "serilog/4.2.0",
+      "hashPath": "serilog.4.2.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.Console/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fQGWqVMClCP2yEyTXPIinSr5c+CBGUvBybPxjAGcf7ctDhadFhrQw03Mv8rJ07/wR5PDfFjewf2LimvXCDzpbA==",
+      "path": "serilog.sinks.console/6.0.0",
+      "hashPath": "serilog.sinks.console.6.0.0.nupkg.sha512"
+    },
+    "Serilog.Sinks.File/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fKL7mXv7qaiNBUC71ssvn/dU0k9t0o45+qm2XgKAlSt19xF+ijjxyA3R6HmCgfKEKwfcfkwWjayuQtRueZFkYw==",
+      "path": "serilog.sinks.file/7.0.0",
+      "hashPath": "serilog.sinks.file.7.0.0.nupkg.sha512"
+    },
+    "SharpGIS.NmeaParser/2.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-S72o5licdtcJIfs7iDVVYif4XmoX4oCGZWokixOR0YpZzV869/FKAwcCkFU6NmyP8MWXTgpjo1H5awimdzEhZQ==",
+      "path": "sharpgis.nmeaparser/2.2.2",
+      "hashPath": "sharpgis.nmeaparser.2.2.2.nupkg.sha512"
+    },
+    "Stub.System.Data.SQLite.Core.NetStandard/1.0.119": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dI7ngiCNgdm+n00nQvFTa+LbHvE9MIQXwMSLRzJI/KAJ7G1WmCachsvfE1CD6xvb3OXJvYYEfv3+S/LHyhN0Rg==",
+      "path": "stub.system.data.sqlite.core.netstandard/1.0.119",
+      "hashPath": "stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512"
+    },
+    "System.ComponentModel.Composition/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bGhUX5BTivJ9Wax0qnJy7uGq7dn/TQkEpJ2Fpu1etg8dbPwyDkUzNPc1d3I2/jUr9y4wDI3a1dkSmi8X21Pzbw==",
+      "path": "system.componentmodel.composition/8.0.0",
+      "hashPath": "system.componentmodel.composition.8.0.0.nupkg.sha512"
+    },
+    "System.Configuration.ConfigurationManager/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gPYFPDyohW2gXNhdQRSjtmeS6FymL2crg4Sral1wtvEJ7DUqFCDWDVbbLobASbzxfic8U1hQEdC7hmg9LHncMw==",
+      "path": "system.configuration.configurationmanager/8.0.1",
+      "hashPath": "system.configuration.configurationmanager.8.0.1.nupkg.sha512"
+    },
+    "System.Data.SqlClient/4.9.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-j4KJO+vC62NyUtNHz854njEqXbT8OmAa5jb1nrGfYWBOcggyYUQE0w/snXeaCjdvkSKWuUD+hfvlbN8pTrJTXg==",
+      "path": "system.data.sqlclient/4.9.0",
+      "hashPath": "system.data.sqlclient.4.9.0.nupkg.sha512"
+    },
+    "System.Data.SQLite/1.0.119": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JSOJpnBf9goMnxGTJFGCmm6AffxgtpuXNXV5YvWO8UNC2zwd12qkUe5lAbnY+2ohIkIukgIjbvR1RA/sWILv3w==",
+      "path": "system.data.sqlite/1.0.119",
+      "hashPath": "system.data.sqlite.1.0.119.nupkg.sha512"
+    },
+    "System.Data.SQLite.Core/1.0.119": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bhQB8HVtRA+OOYw8UTD1F1kU+nGJ0/OZvH1JmlVUI4bGvgVEWeX1NcHjA765NvUoRVuCPlt8PrEpZ1thSsk1jg==",
+      "path": "system.data.sqlite.core/1.0.119",
+      "hashPath": "system.data.sqlite.core.1.0.119.nupkg.sha512"
+    },
+    "System.Data.SQLite.EF6/1.0.119": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BwwgCSeA80gsxdXtU7IQEBrN9kQXWQrD11hNYOJZbXBBI1C4r7hA4QhBAalO1nzijXikthGRUADIEMI3nlucLA==",
+      "path": "system.data.sqlite.ef6/1.0.119",
+      "hashPath": "system.data.sqlite.ef6.1.0.119.nupkg.sha512"
+    },
+    "System.Diagnostics.EventLog/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-n1ZP7NM2Gkn/MgD8+eOT5MulMj6wfeQMNS2Pizvq5GHCZfjlFMXV2irQlQmJhwA2VABC57M0auudO89Iu2uRLg==",
+      "path": "system.diagnostics.eventlog/8.0.1",
+      "hashPath": "system.diagnostics.eventlog.8.0.1.nupkg.sha512"
+    },
+    "System.Drawing.Common/8.0.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MdajRp3P+FOlThgY6FBjAqnmLiVl5t2yWEC/2AsDMqx1zYbJG3G5TnscFBQ4obqcaGqvN5UnhQHSFaJFG2HftQ==",
+      "path": "system.drawing.common/8.0.10",
+      "hashPath": "system.drawing.common.8.0.10.nupkg.sha512"
+    },
+    "System.IO.Pipelines/9.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5WXo+3MGcnYn54+1ojf+kRzKq1Q6sDUnovujNJ2ky1nl1/kP3+PMil9LPbFvZ2mkhvAGmQcY07G2sfHat/v0Fw==",
+      "path": "system.io.pipelines/9.0.5",
+      "hashPath": "system.io.pipelines.9.0.5.nupkg.sha512"
+    },
+    "System.IO.Ports/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MaiPbx2/QXZc62gm/DrajRrGPG1lU4m08GWMoWiymPYM+ba4kfACp2PbiYpqJ4QiFGhHD00zX3RoVDTucjWe9g==",
+      "path": "system.io.ports/8.0.0",
+      "hashPath": "system.io.ports.8.0.0.nupkg.sha512"
+    },
+    "System.Management/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jrK22i5LRzxZCfGb+tGmke2VH7oE0DvcDlJ1HAKYU8cPmD8XnpUT0bYn2Gy98GEhGjtfbR/sxKTVb+dE770pfA==",
+      "path": "system.management/8.0.0",
+      "hashPath": "system.management.8.0.0.nupkg.sha512"
+    },
+    "System.Runtime.Caching/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tdl7Q47P09UpRu0C/OQsGJU6GacBzzk4vfp5My9rodD+BchrxmajORnTthH8RxPUTPrIoVDJmLyvJcGxB267nQ==",
+      "path": "system.runtime.caching/8.0.1",
+      "hashPath": "system.runtime.caching.8.0.1.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/9.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HJPmqP2FsE+WVUUlTsZ4IFRSyzw40yz0ubiTnsaqm+Xo5fFZhVRvx6Zn8tLXj92/6pbre6OA4QL2A2vnCSKxJA==",
+      "path": "system.text.encodings.web/9.0.5",
+      "hashPath": "system.text.encodings.web.9.0.5.nupkg.sha512"
+    },
+    "System.Text.Json/9.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rnP61ZfloTgPQPe7ecr36loNiGX3g1PocxlKHdY/FUpDSsExKkTxpMAlB4X35wNEPr1X7mkYZuQvW3Lhxmu7KA==",
+      "path": "system.text.json/9.0.5",
+      "hashPath": "system.text.json.9.0.5.nupkg.sha512"
+    },
+    "ToastNotifications/2.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0ZBWG0FCPafwbIzNhjWgC0GEOyk51GF3rYWrh5QJ61ZxDEoLgdDsEUt8HMxYN7lRLVt/mWhtgdbe4OmhXfwtkA==",
+      "path": "toastnotifications/2.5.1",
+      "hashPath": "toastnotifications.2.5.1.nupkg.sha512"
+    },
+    "Trinet.Core.IO.Ntfs/4.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JNicXoEckqyas48W0AOLTM2vrAS33eHH5wuo+fjYQtHdn5zeCTlTUjsRQ0BJGYGkkS82xOnmUx/WXtlp9mryyg==",
+      "path": "trinet.core.io.ntfs/4.1.2",
+      "hashPath": "trinet.core.io.ntfs.4.1.2.nupkg.sha512"
+    },
+    "Microsoft.Web.WebView2.Core/1.0.3296.44": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.WinForms/1.0.3296.44": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.Wpf/1.0.3296.44": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

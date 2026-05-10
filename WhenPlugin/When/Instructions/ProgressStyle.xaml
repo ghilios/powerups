@@ -1,0 +1,39 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ninactrl="clr-namespace:NINA.CustomControlLibrary;assembly=NINA.CustomControlLibrary">
+    <DataTemplate x:Key="CreatedItem">
+        <Grid Width="15" Height="15" />
+    </DataTemplate>
+    <DataTemplate x:Key="RunningItem">
+        <ninactrl:LoadingControl FrameworkElement.Width="15" FrameworkElement.Height="15" FrameworkElement.HorizontalAlignment="Center" FrameworkElement.VerticalAlignment="Center" ninactrl:LoadingControl.LoadingImageBrush="{StaticResource ButtonForegroundBrush}" />
+    </DataTemplate>
+    <DataTemplate x:Key="CompletedItem">
+        <Path Width="15" Height="15" Stretch="Uniform" Data="{StaticResource CheckedSVG}" Fill="{StaticResource ButtonForegroundBrush}" />
+    </DataTemplate>
+    <DataTemplate x:Key="FailedItem">
+        <Border Width="15" Height="15" BorderThickness="1" CornerRadius="10" Background="{StaticResource NotificationErrorBrush}" BorderBrush="{StaticResource BorderBrush}">
+            <Path Stretch="Uniform" Data="{StaticResource CancelCircledSVG}" Fill="{StaticResource ButtonForegroundBrush}" />
+        </Border>
+    </DataTemplate>
+    <DataTemplate x:Key="SkippedItem">
+        <Path Width="15" Height="15" Stretch="Uniform" Data="{StaticResource SkipSVG}" Fill="{StaticResource ButtonForegroundBrush}" />
+    </DataTemplate>
+    <Style x:Key="ProgressPresenter" TargetType="{x:Type ContentPresenter}">
+        <Setter Property="ContentTemplate" Value="{StaticResource CreatedItem}" />
+        <Style.Triggers>
+            <DataTrigger Value="1" Binding="{Binding Status}">
+                <Setter Property="ContentTemplate" Value="{StaticResource RunningItem}" />
+            </DataTrigger>
+            <DataTrigger Value="2" Binding="{Binding Status}">
+                <Setter Property="ContentTemplate" Value="{StaticResource CompletedItem}" />
+            </DataTrigger>
+            <DataTrigger Value="3" Binding="{Binding Status}">
+                <Setter Property="ContentTemplate" Value="{StaticResource FailedItem}" />
+            </DataTrigger>
+            <DataTrigger Value="4" Binding="{Binding Status}">
+                <Setter Property="ContentTemplate" Value="{StaticResource SkippedItem}" />
+            </DataTrigger>
+            <DataTrigger Value="5" Binding="{Binding Status}">
+                <Setter Property="ContentTemplate" Value="{StaticResource SkippedItem}" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+</ResourceDictionary>

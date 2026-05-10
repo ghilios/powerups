@@ -1,0 +1,116 @@
+﻿<ResourceDictionary x:Class="WhenPlugin.When.DockableTemplates" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:alt="clr-namespace:NINA.WPF.Base.View;assembly=NINA.WPF.Base" xmlns:local="clr-namespace:WhenPlugin.When" xmlns:nina="clr-namespace:NINA.View.Sequencer;assembly=NINA.Sequencer" xmlns:util="clr-namespace:NINA.Core.Utility;assembly=NINA.Core">
+    <DataTemplate x:Key="{DataTemplateKey {x:Type local:DockableExpr}}" DataType="{x:Type local:DockableExpr}">
+        <Grid VerticalAlignment="Center" Background="{StaticResource BackgroundBrush}" PreviewGiveFeedback="DragFeedback">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="20" />
+                <ColumnDefinition Width="7*" />
+                <ColumnDefinition Width="4*" />
+                <ColumnDefinition Width="1*" />
+                <ColumnDefinition Width="20" />
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0" HorizontalAlignment="Left" Margin="0,-2,5,0" Text="⬍" FontSize="16" FontWeight="Bold" AllowDrop="True" MouseMove="MouseMove" Drop="DropExpr" DragEnter="DragEnter" DragLeave="DragLeave">
+                <UIElement.RenderTransform>
+                    <ScaleTransform ScaleX="2" ScaleY="1" />
+                </UIElement.RenderTransform>
+            </TextBlock>
+            <TextBox Grid.Column="1" AllowDrop="False" BorderThickness="0" Text="{Binding Expression}" />
+            <TextBlock Name="val" Grid.Column="2" ToolTip="" AllowDrop="True" Text="{Binding DockableValue}" ToolTipOpening="OpenTooltip" Drop="DropExpr" />
+            <Popup Name="popup" Placement="Bottom" Width="200" Height="25" Margin="0,20,0,0" PlacementTarget="{Binding ElementName=val}" MouseLeave="PopupMouseLeave">
+                <Border BorderBrush="#FF000000" BorderThickness="0" Background="{StaticResource ButtonBackgroundBrush}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Foreground="#FFFFFFFF" VerticalAlignment="Center" Margin="5,0,0,0" Text="{Binding Expression}" />
+                        <TextBlock Foreground="#FFFFFFFF" Text=": " VerticalAlignment="Center" Margin="0,0,5,0" />
+                        <TextBox Name="newvalue" Width="100" Foreground="#FFFFFFFF" VerticalAlignment="Center" Margin="0,0,15,0" KeyDown="PopupKeyDown" />
+                    </StackPanel>
+                </Border>
+            </Popup>
+            <Button Grid.Column="3" HorizontalAlignment="Right" Margin="0,0,0,0" Content="✍" Visibility="{Binding IsEditable, Converter={StaticResource BooleanToVisibilityCollapsedConverter}}" Click="EditExpr" />
+            <Button Grid.Column="4" HorizontalAlignment="Right" Margin="0,0,0,0" Content="✖" Click="DeleteExpr" />
+            <Popup Width="100" PopupAnimation="Fade" Placement="Mouse" AllowsTransparency="False" StaysOpen="False" IsOpen="{Binding IsOpen}">
+                <Border CornerRadius="3" BorderThickness="3" Background="{StaticResource BackgroundBrush}" BorderBrush="{StaticResource ButtonBackgroundBrush}">
+                    <ContentControl FontSize="12" Margin="5,5,5,5" Background="{StaticResource ButtonBackgroundBrush}">
+                        <StackPanel>
+                            <TextBlock Margin="0,10,0,10" Text="Display Type" Background="{StaticResource ButtonBackgroundBrush}" />
+                            <StackPanel Orientation="Vertical">
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="True" GroupName="displaygrp" Checked="CheckDisplay">Numeric</RadioButton>
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="False" GroupName="displaygrp" Checked="CheckDisplay">Boolean</RadioButton>
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="False" GroupName="displaygrp" Checked="CheckDisplay">Filter</RadioButton>
+                            </StackPanel>
+                            <TextBlock Margin="0,10,0,10" Text="Conversion" Background="{StaticResource ButtonBackgroundBrush}" />
+                            <StackPanel Margin="0,0,0,10">
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="True" GroupName="numgrp" Checked="CheckConversion">None</RadioButton>
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="False" GroupName="numgrp" Checked="CheckConversion">C to F</RadioButton>
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="False" GroupName="numgrp" Checked="CheckConversion">m/s to mph</RadioButton>
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="False" GroupName="numgrp" Checked="CheckConversion">kph to mph</RadioButton>
+                                <RadioButton VerticalContentAlignment="Center" IsChecked="False" GroupName="numgrp" Checked="CheckConversion">hPa to inhg</RadioButton>
+                            </StackPanel>
+                        </StackPanel>
+                    </ContentControl>
+                </Border>
+            </Popup>
+        </Grid>
+    </DataTemplate>
+    <DataTemplate x:Key="{DataTemplateKey {x:Type local:WhenPluginDockable}}" DataType="{x:Type local:WhenPluginDockable}">
+        <Grid>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Grid.Row="0" MinHeight="20" Width="100" VerticalAlignment="Top" HorizontalAlignment="Stretch" Command="{Binding AddInstruction}">
+                    <TextBlock Text="Add Expression" FontSize="12" TextWrapping="Wrap" Foreground="{StaticResource ButtonForegroundBrush}" />
+                </Button>
+                <TextBlock Margin="5,-2,0,0" Text="🛈" FontSize="18">
+                    <FrameworkElement.ToolTip>
+                        <StackPanel Orientation="Vertical" HorizontalAlignment="Left">
+                            <Grid Background="{StaticResource ButtonBackgroundBrush}">
+                                <FrameworkElement.Resources>
+                                    <ResourceDictionary>
+                                        <Style x:Key="{x:Type ItemsControl}" TargetType="{x:Type ItemsControl}">
+                                            <Setter Property="Padding" Value="5,0,5,0" />
+                                        </Style>
+                                    </ResourceDictionary>
+                                </FrameworkElement.Resources>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="210" />
+                                    <ColumnDefinition Width="140" />
+                                    <ColumnDefinition Width="140" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Grid.Column="0" Text="Device Data" TextAlignment="Left" HorizontalAlignment="Left" TextDecorations="Underline" />
+                                <TextBlock Grid.Column="1" Text="Switch Data" TextAlignment="Left" HorizontalAlignment="Left" TextDecorations="Underline" />
+                                <TextBlock Grid.Column="2" Text="Weather Data" TextAlignment="Left" HorizontalAlignment="Left" TextDecorations="Underline" />
+                            </Grid>
+                            <Grid Background="{StaticResource ButtonBackgroundBrush}">
+                                <FrameworkElement.Resources>
+                                    <ResourceDictionary>
+                                        <Style x:Key="{x:Type ItemsControl}" TargetType="{x:Type ItemsControl}">
+                                            <Setter Property="Padding" Value="0,0,0,0" />
+                                            <Setter Property="TextBlock.TextAlignment" Value="Left" />
+                                        </Style>
+                                    </ResourceDictionary>
+                                </FrameworkElement.Resources>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="210" />
+                                    <ColumnDefinition Width="140" />
+                                    <ColumnDefinition Width="140" />
+                                </Grid.ColumnDefinitions>
+                                <ItemsControl Grid.Column="0" ItemsSource="{Binding Exp.GenericData}" />
+                                <ItemsControl Grid.Column="1" ItemsSource="{Binding Exp.GaugeSwitchData}" />
+                                <ItemsControl Grid.Column="2" ItemsSource="{Binding Exp.WeatherData}" />
+                            </Grid>
+                        </StackPanel>
+                    </FrameworkElement.ToolTip>
+                </TextBlock>
+            </StackPanel>
+            <ScrollViewer VerticalScrollBarVisibility="Auto" CanContentScroll="True" Margin="0,20,0,0">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <Border Grid.Row="1" BorderThickness="1" BorderBrush="{StaticResource BorderBrush}">
+                        <Grid Background="{StaticResource BackgroundBrush}">
+                            <ItemsControl MinHeight="35" ItemsSource="{Binding ExpressionList}" />
+                        </Grid>
+                    </Border>
+                </Grid>
+            </ScrollViewer>
+        </Grid>
+    </DataTemplate>
+</ResourceDictionary>
